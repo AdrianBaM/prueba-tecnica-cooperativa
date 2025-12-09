@@ -1,0 +1,22 @@
+{
+  "usuario": [
+    {
+      "id": 1765316998375,
+      "nombre": "Adrian Barragan",
+      "email": "adbar123@gmail.com",
+      "edad": 24
+    },
+    {
+      "id": 1765317026924,
+      "nombre": "Carlos Divas",
+      "email": "carlitos@gmail.com",
+      "edad": 22
+    },
+    {
+      "id": 1765317047909,
+      "nombre": "Ana Sofia Diaz",
+      "email": "anasof3@gmail.com",
+      "edad": 18
+    }
+  ]
+}
